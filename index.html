@@ -1,0 +1,1053 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prime Outfit Sunam | Clothes & Jeans</title>
+  <meta name="description" content="Prime Outfit Sunam - Shop latest clothes and jeans. Check availability and order on WhatsApp.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#f7f5f2;
+      --surface:#ffffff;
+      --ink:#171614;
+      --muted:#6a6762;
+      --line:#e6e1da;
+      --accent:#1a1a18;
+      --accent-soft:#efebe6;
+      --green:#1f7a4a;
+      --green-bg:#eaf5ee;
+      --red:#b83d2e;
+      --red-bg:#faeeec;
+      --wa:#1f8a4c;
+      --radius:14px;
+      --shadow:0 8px 24px rgba(23,22,20,.06);
+      --font:'DM Sans', system-ui, -apple-system, sans-serif;
+      --display:'Bebas Neue', Impact, sans-serif;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:var(--font);color:var(--ink);background:var(--bg);line-height:1.45;-webkit-tap-highlight-color:transparent}
+    img{display:block;max-width:100%}
+    a{color:inherit}
+    button,input,select,textarea{font:inherit;color:inherit}
+    button{cursor:pointer}
+    .wrap{width:min(1180px, calc(100% - 40px));margin:0 auto}
+
+    /* Header */
+    .site-header{position:sticky;top:0;z-index:40;background:rgba(247,245,242,.92);backdrop-filter:blur(10px);border-bottom:1px solid rgba(23,22,20,.08)}
+    .header-row{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px;padding:10px 0}
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+    .brand-mark{width:42px;height:42px;border-radius:12px;background:var(--ink);color:#f7f5f2;display:grid;place-items:center;font-family:var(--display);font-size:22px;letter-spacing:1px;flex:0 0 auto}
+    .brand-name{font-size:18px;font-weight:700;letter-spacing:-.01em;line-height:1.1}
+    .brand-sub{font-size:12px;color:var(--muted);margin-top:2px}
+    .header-actions{display:flex;align-items:center;gap:10px}
+    .icon-btn{width:42px;height:42px;border-radius:12px;border:1px solid var(--line);background:var(--surface);display:grid;place-items:center;color:var(--ink);text-decoration:none;transition:.18s ease}
+    .icon-btn:hover{border-color:#cfc8bc;transform:translateY(-1px)}
+    .icon-btn svg{width:20px;height:20px}
+    .admin-pill{height:42px;padding:0 16px;border-radius:12px;border:1px solid var(--line);background:var(--surface);font-size:14px;font-weight:600;display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+    .admin-pill:hover{border-color:#cfc8bc}
+    .admin-pill .dot{width:8px;height:8px;border-radius:50%;background:#c9c3ba}
+    .admin-pill.logged .dot{background:var(--green)}
+
+    /* Hero */
+    .hero{padding:28px 0 10px}
+    .hero-card{background:var(--ink);color:#f7f5f2;border-radius:28px;padding:32px 24px;display:grid;grid-template-columns:1.3fr .9fr;gap:24px;align-items:end;overflow:hidden;position:relative}
+    .hero-card::after{content:'';position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;border:1px solid rgba(255,255,255,.12);pointer-events:none}
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#cfc8bc;margin-bottom:14px}
+    .eyebrow::before{content:'';width:18px;height:1px;background:#cfc8bc}
+    .hero h1{margin:0;font-family:var(--display);font-size:clamp(52px, 10vw, 104px);line-height:.9;letter-spacing:.01em;font-weight:400}
+    .hero h1 span{color:#c9c2b8}
+    .hero p{margin:18px 0 0;max-width:520px;color:#d8d2c9;font-size:16px;line-height:1.7}
+    .hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 20px;border-radius:12px;border:1px solid transparent;font-size:15px;font-weight:600;text-decoration:none;transition:.18s ease;white-space:nowrap}
+    .btn:hover{transform:translateY(-1px)}
+    .btn-primary{background:#f7f5f2;color:var(--ink)}
+    .btn-outline-light{background:transparent;color:#f7f5f2;border-color:rgba(255,255,255,.28)}
+    .btn-outline-light:hover{border-color:rgba(255,255,255,.6)}
+    .hero-side{justify-self:end;text-align:right}
+    .hero-badge{display:inline-block;padding:18px 20px;border:1px solid rgba(255,255,255,.16);border-radius:18px;background:rgba(255,255,255,.04);min-width:220px;text-align:left}
+    .hero-badge .label{font-size:12px;color:#cfc8bc;text-transform:uppercase;letter-spacing:.1em;margin-bottom:8px}
+    .hero-badge .value{font-size:17px;font-weight:600;color:#f7f5f2;line-height:1.4}
+    .hero-badge .value a{color:#f7f5f2;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.3)}
+    .hero-badge + .hero-badge{margin-top:10px}
+
+    /* Toolbar */
+    .toolbar{padding:26px 0 8px;position:sticky;top:73px;z-index:20;background:linear-gradient(to bottom, var(--bg) 70%, rgba(247,245,242,0))}
+    .toolbar-row{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+    .section-title{margin:0;font-size:28px;font-weight:700;letter-spacing:-.02em}
+    .section-title small{display:block;font-size:14px;font-weight:500;color:var(--muted);margin-top:4px;letter-spacing:0}
+    .search-wrap{position:relative;width:min(340px, 100%)}
+    .search-wrap svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:18px;height:18px;color:#8a8680;pointer-events:none}
+    .search-input{width:100%;height:48px;padding:0 16px 0 42px;border-radius:12px;border:1px solid var(--line);background:var(--surface);font-size:15px;outline:none;transition:.18s}
+    .search-input:focus{border-color:#bdb6ab;box-shadow:0 0 0 4px rgba(23,22,20,.04)}
+    .filters{display:flex;gap:8px;overflow:auto;padding:14px 2px 4px;margin:0 -2px;scrollbar-width:none}
+    .filters::-webkit-scrollbar{display:none}
+    .filter-chip{height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--muted);font-size:14px;font-weight:600;white-space:nowrap;flex:0 0 auto;transition:.18s}
+    .filter-chip:hover{color:var(--ink);border-color:#ccc5ba}
+    .filter-chip.active{background:var(--ink);color:#f7f5f2;border-color:var(--ink)}
+
+    /* Products */
+    .catalog{padding:10px 0 56px}
+    .status-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:6px 0 18px;color:var(--muted);font-size:14px;flex-wrap:wrap}
+    .status-bar strong{color:var(--ink)}
+    .grid{display:grid;grid-template-columns:repeat(4, 1fr);gap:20px}
+    .card{background:var(--surface);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 2px 8px rgba(23,22,20,.03);display:flex;flex-direction:column;transition:.2s ease}
+    .card:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+    .card-media{aspect-ratio:4/5;background:#ece8e2;position:relative;overflow:hidden}
+    .card-media img{width:100%;height:100%;object-fit:cover}
+    .card-media .no-photo{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#9a958f;padding:24px;text-align:center}
+    .card-media .no-photo svg{width:42px;height:42px;opacity:.55}
+    .card-media .no-photo span{font-size:13px;font-weight:500}
+    .badge{position:absolute;top:14px;left:14px;padding:7px 12px;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.02em;backdrop-filter:blur(6px)}
+    .badge.available{background:rgba(234,245,238,.95);color:#16613a}
+    .badge.sold{background:rgba(250,238,236,.95);color:#a13628}
+    .badge-cat{position:absolute;top:14px;right:14px;padding:7px 12px;border-radius:999px;font-size:11px;font-weight:700;background:rgba(255,255,255,.92);color:#4f4b46}
+    .card-body{padding:16px;display:flex;flex-direction:column;gap:10px;flex:1}
+    .card-top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+    .card-title{margin:0;font-size:17px;font-weight:700;line-height:1.3;letter-spacing:-.01em}
+    .card-price{font-size:17px;font-weight:700;color:var(--ink);white-space:nowrap}
+    .card-meta{font-size:13px;color:var(--muted);min-height:19px}
+    .card-actions{margin-top:auto;padding-top:6px;display:flex;gap:8px}
+    .btn-order{flex:1;min-height:44px;border-radius:10px;border:none;background:var(--ink);color:#f7f5f2;font-size:14px;font-weight:600;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none}
+    .btn-order:hover{background:#33322f}
+    .btn-order.sold-btn{background:#ece8e3;color:#8a857f;pointer-events:none}
+    .btn-order svg{width:16px;height:16px;flex:0 0 auto}
+
+    /* Empty / loading */
+    .state-box{padding:56px 24px;text-align:center;background:var(--surface);border:1px dashed #d8d2c9;border-radius:24px;color:var(--muted)}
+    .state-box h3{margin:0 0 8px;color:var(--ink);font-size:22px;letter-spacing:-.01em}
+    .state-box p{margin:0 auto;max-width:460px;line-height:1.7}
+    .state-icon{width:56px;height:56px;border-radius:16px;background:var(--accent-soft);display:grid;place-items:center;margin:0 auto 16px;color:var(--ink)}
+    .state-icon svg{width:26px;height:26px}
+    .spinner{width:28px;height:28px;border:3px solid #e3ddd5;border-top-color:var(--ink);border-radius:50%;animation:spin .8s linear infinite;margin:0 auto 14px}
+    @keyframes spin{to{transform:rotate(360deg)}}
+
+    /* Footer */
+    .footer{padding:28px 0 100px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+    .footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:flex-start}
+    .footer-brand{font-size:18px;font-weight:700;color:var(--ink);margin-bottom:6px}
+    .footer a{color:var(--ink);text-decoration:none;border-bottom:1px solid #ccc6bc}
+    .footer-links{display:flex;gap:18px;flex-wrap:wrap}
+
+    /* WhatsApp float */
+    .wa-float{position:fixed;right:18px;bottom:18px;width:58px;height:58px;border-radius:18px;background:#25a05a;color:#fff;display:grid;place-items:center;box-shadow:0 10px 24px rgba(31,138,74,.28);z-index:30;text-decoration:none;transition:.18s}
+    .wa-float:hover{transform:translateY(-2px);background:#1f8f50}
+    .wa-float svg{width:28px;height:28px}
+
+    /* Modal */
+    .modal{position:fixed;inset:0;background:rgba(23,22,20,.42);display:none;align-items:center;justify-content:center;padding:20px;z-index:60;overflow:auto}
+    .modal.show{display:flex}
+    .modal-panel{width:min(560px, 100%);background:var(--surface);border-radius:24px;border:1px solid rgba(255,255,255,.6);box-shadow:0 20px 60px rgba(0,0,0,.18);margin:auto}
+    .modal-panel.wide{width:min(920px, 100%)}
+    .modal-head{padding:22px 24px;border-bottom:1px solid var(--line);display:flex;align-items:flex-start;justify-content:space-between;gap:16px}
+    .modal-head h2{margin:0;font-size:24px;letter-spacing:-.02em}
+    .modal-head p{margin:6px 0 0;color:var(--muted);font-size:14px;line-height:1.6}
+    .close-btn{width:40px;height:40px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--muted);display:grid;place-items:center;flex:0 0 auto}
+    .close-btn:hover{color:var(--ink);border-color:#ccc5ba}
+    .modal-body{padding:24px}
+    .field{margin-bottom:16px}
+    .field label{display:block;font-size:14px;font-weight:600;margin-bottom:7px;color:#2f2d2a}
+    .field .hint{display:block;margin-top:6px;font-size:12px;color:var(--muted);line-height:1.5}
+    .input, .select{width:100%;min-height:48px;padding:0 14px;border-radius:12px;border:1px solid #d8d2c9;background:#fff;font-size:15px;outline:none;transition:.18s}
+    .input:focus, .select:focus{border-color:#9f9890;box-shadow:0 0 0 4px rgba(23,22,20,.04)}
+    textarea.input{min-height:90px;padding:12px 14px;resize:vertical}
+    .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    .form-grid .field{margin-bottom:0}
+    .form-actions{display:flex;gap:10px;justify-content:flex-end;margin-top:22px;flex-wrap:wrap}
+    .btn-dark{background:var(--ink);color:#f7f5f2;border:none}
+    .btn-dark:hover{background:#33322f}
+    .btn-light{background:#fff;color:var(--ink);border:1px solid var(--line)}
+    .btn-danger{background:#fff;color:var(--red);border:1px solid #ebcfcb}
+    .btn-danger:hover{background:var(--red-bg)}
+    .form-msg{margin-top:14px;padding:12px 14px;border-radius:10px;font-size:14px;line-height:1.6;display:none}
+    .form-msg.show{display:block}
+    .form-msg.error{background:#faeeec;color:#a13628}
+    .form-msg.success{background:#eaf5ee;color:#16613a}
+    .form-msg.info{background:#f3f0eb;color:#5a5651}
+
+    /* Admin panel */
+    .admin-top{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:20px;flex-wrap:wrap}
+    .admin-top h3{margin:0;font-size:18px}
+    .admin-stats{display:flex;gap:10px;flex-wrap:wrap}
+    .stat{padding:10px 14px;background:#f6f4f1;border-radius:12px;font-size:13px;color:var(--muted)}
+    .stat b{color:var(--ink);font-size:16px;margin-right:4px}
+    .admin-layout{display:grid;grid-template-columns:340px 1fr;gap:24px;align-items:start}
+    .panel-box{background:#fbfaf8;border:1px solid var(--line);border-radius:18px;padding:20px}
+    .panel-box h3{margin:0 0 16px;font-size:17px;letter-spacing:-.01em}
+    .product-list{display:flex;flex-direction:column;gap:12px;max-height:560px;overflow:auto;padding-right:4px}
+    .admin-item{display:flex;gap:12px;align-items:center;padding:12px;background:#fff;border:1px solid var(--line);border-radius:14px}
+    .admin-thumb{width:64px;height:64px;border-radius:10px;background:#ece8e2;object-fit:cover;flex:0 0 auto;display:grid;place-items:center;color:#9a958f}
+    .admin-thumb svg{width:22px;height:22px}
+    .admin-item-info{flex:1;min-width:0}
+    .admin-item-name{font-size:15px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .admin-item-meta{font-size:12px;color:var(--muted);margin-top:3px}
+    .admin-item-actions{display:flex;gap:6px;flex:0 0 auto}
+    .mini-btn{width:36px;height:36px;border-radius:9px;border:1px solid var(--line);background:#fff;display:grid;place-items:center;color:#66625d}
+    .mini-btn:hover{border-color:#ccc5ba;color:var(--ink)}
+    .mini-btn.danger:hover{color:var(--red);border-color:#ebcfcb;background:var(--red-bg)}
+    .mini-btn svg{width:16px;height:16px}
+    .setup-box{padding:16px;background:#f6f4f1;border:1px solid var(--line);border-radius:14px;margin-bottom:18px}
+    .setup-box h4{margin:0 0 6px;font-size:14px;color:var(--ink)}
+    .setup-box p,.setup-box li{font-size:13px;color:var(--muted);line-height:1.7}
+    .setup-box ol{margin:8px 0 0;padding-left:18px}
+    .setup-box code{background:#ece8e3;padding:1px 5px;border-radius:4px;font-size:12px;color:var(--ink)}
+    .config-ok{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:#16613a;background:#eaf5ee;padding:8px 12px;border-radius:8px;margin-bottom:16px}
+    .config-ok.warn{color:#8a5a12;background:#fbf5e6}
+
+    /* Responsive */
+    @media (max-width: 1020px){
+      .grid{grid-template-columns:repeat(3, 1fr)}
+      .admin-layout{grid-template-columns:1fr}
+      .product-list{max-height:none}
+    }
+    @media (max-width: 760px){
+      .hero-card{grid-template-columns:1fr;padding:26px 20px}
+      .hero-side{justify-self:stretch;text-align:left}
+      .hero-badge{width:100%;min-width:0}
+      .grid{grid-template-columns:repeat(2, 1fr);gap:14px}
+      .card-body{padding:13px}
+      .card-title,.card-price{font-size:15px}
+      .toolbar{top:72px}
+      .admin-pill span.label{display:none}
+      .admin-pill{width:42px;padding:0;justify-content:center}
+      .form-grid{grid-template-columns:1fr}
+      .modal-head,.modal-body{padding:20px}
+    }
+    @media (max-width: 420px){
+      .wrap{width:min(1180px, calc(100% - 28px))}
+      .grid{gap:10px}
+      .card{border-radius:16px}
+      .badge{top:10px;left:10px;padding:6px 9px;font-size:11px}
+      .badge-cat{display:none}
+      .btn-order{font-size:13px;min-height:42px}
+      .header-actions{gap:8px}
+      .hero h1{font-size:64px}
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="#" aria-label="Prime Outfit Sunam home">
+        <div class="brand-mark">PO</div>
+        <div>
+          <div class="brand-name">Prime Outfit</div>
+          <div class="brand-sub">Sunam &bull; Clothing Store</div>
+        </div>
+      </a>
+      <div class="header-actions">
+        <a class="icon-btn" href="https://www.instagram.com/prime_outfit.sunam/" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4.2"></circle><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"></circle></svg>
+        </a>
+        <a class="icon-btn" href="tel:+919815878125" aria-label="Call">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07A19.5 19.5 0 0 1 5.17 12.8 19.8 19.8 0 0 1 2.11 4.14 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.72c.13 1 .37 1.98.72 2.92a2 2 0 0 1-.45 2.11L8.1 10a16 16 0 0 0 5.9 5.9l1.27-1.27a2 2 0 0 1 2.11-.45c.94.35 1.92.59 2.92.72A2 2 0 0 1 22 16.9z"/></svg>
+        </a>
+        <button class="admin-pill" id="adminBtn" type="button" aria-label="Admin login">
+          <span class="dot"></span>
+          <span class="label" id="adminBtnLabel">Admin Login</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-card">
+        <div>
+          <div class="eyebrow">Sunam's Clothing Store</div>
+          <h1>PRIME<br><span>OUTFIT</span></h1>
+          <p>Fresh styles, quality fits. Check what's available and order directly on WhatsApp — quick and easy.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#catalog">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+              Browse Collection
+            </a>
+            <a class="btn btn-outline-light" href="https://wa.me/919815878125?text=Hi%20Prime%20Outfit%20Sunam%2C%20I%20want%20to%20know%20about%20your%20collection." target="_blank" rel="noopener">
+              Order on WhatsApp
+            </a>
+          </div>
+        </div>
+        <div class="hero-side">
+          <div class="hero-badge">
+            <div class="label">WhatsApp / Call</div>
+            <div class="value"><a href="tel:+919815878125">+91 98158 78125</a></div>
+          </div>
+          <div class="hero-badge">
+            <div class="label">Instagram</div>
+            <div class="value"><a href="https://www.instagram.com/prime_outfit.sunam/" target="_blank" rel="noopener">@prime_outfit.sunam</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Catalog -->
+  <section class="catalog" id="catalog">
+    <div class="wrap">
+      <div class="toolbar">
+        <div class="toolbar-row">
+          <div>
+            <h2 class="section-title">Our Collection
+              <small>Find your next outfit</small>
+            </h2>
+          </div>
+          <div class="search-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input class="search-input" id="searchInput" type="search" placeholder="Search products..." aria-label="Search products">
+          </div>
+        </div>
+        <div class="filters" id="filters" aria-label="Category filters">
+          <button class="filter-chip active" data-filter="all" type="button">All</button>
+          <button class="filter-chip" data-filter="Jeans" type="button">Jeans</button>
+          <button class="filter-chip" data-filter="Shirts" type="button">Shirts</button>
+          <button class="filter-chip" data-filter="T-Shirts" type="button">T-Shirts</button>
+          <button class="filter-chip" data-filter="Trousers" type="button">Trousers</button>
+          <button class="filter-chip" data-filter="Jackets" type="button">Jackets</button>
+          <button class="filter-chip" data-filter="Hoodies" type="button">Hoodies</button>
+          <button class="filter-chip" data-filter="Shorts" type="button">Shorts</button>
+          <button class="filter-chip" data-filter="Ethnic Wear" type="button">Ethnic Wear</button>
+          <button class="filter-chip" data-filter="Accessories" type="button">Accessories</button>
+          <button class="filter-chip" data-filter="Other" type="button">Other</button>
+        </div>
+      </div>
+
+      <div class="status-bar">
+        <div><strong id="countLabel">0</strong> items</div>
+        <div id="stockLabel">Updated live</div>
+      </div>
+
+      <div id="productsArea">
+        <div class="state-box">
+          <div class="spinner"></div>
+          <h3>Loading collection...</h3>
+          <p>Please wait a moment.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="wrap footer-row">
+      <div>
+        <div class="footer-brand">Prime Outfit Sunam</div>
+        <div>Quality clothes &amp; jeans in Sunam.</div>
+        <div style="margin-top:8px;">Call / WhatsApp: <a href="tel:+919815878125">+91 98158 78125</a></div>
+      </div>
+      <div class="footer-links">
+        <a href="https://www.instagram.com/prime_outfit.sunam/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://wa.me/919815878125" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="#" id="adminFooterLink">Admin</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp floating button -->
+  <a class="wa-float" href="https://wa.me/919815878125?text=Hi%20Prime%20Outfit%20Sunam%2C%20I%20want%20to%20know%20about%20your%20collection." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.94 11.94 0 0 0 12.02 0C5.4 0 .02 5.38.02 12c0 2.12.55 4.18 1.6 6L0 24l6.16-1.6A11.95 11.95 0 0 0 12.02 24C18.64 24 24 18.62 24 12c0-3.2-1.25-6.2-3.48-8.52zM12.02 21.82c-1.86 0-3.68-.5-5.27-1.44l-.38-.22-3.66.95.98-3.57-.25-.37A9.8 9.8 0 0 1 2.2 12c0-5.42 4.4-9.82 9.82-9.82 2.62 0 5.08 1.02 6.93 2.88A9.74 9.74 0 0 1 21.84 12c0 5.42-4.4 9.82-9.82 9.82zm5.38-7.36c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.66.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.05-.17-.3-.02-.46.13-.6.13-.13.3-.35.44-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.6-.91-2.2-.24-.57-.48-.5-.66-.5h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.06 2.87 1.21 3.07.15.2 2.1 3.2 5.08 4.48.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.75-.72 2-1.41.24-.69.24-1.28.17-1.41-.07-.12-.27-.2-.57-.35z"/></svg>
+  </a>
+
+  <!-- Login Modal -->
+  <div class="modal" id="loginModal" aria-hidden="true">
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+      <div class="modal-head">
+        <div>
+          <h2 id="loginTitle">Admin Login</h2>
+          <p>Sign in to add products, upload photos, and update stock.</p>
+        </div>
+        <button class="close-btn" type="button" data-close="loginModal" aria-label="Close">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <form id="loginForm" novalidate>
+          <div class="field">
+            <label for="loginUser">User ID</label>
+            <input class="input" id="loginUser" type="text" autocomplete="username" placeholder="Enter user ID" required>
+          </div>
+          <div class="field">
+            <label for="loginPass">Password</label>
+            <input class="input" id="loginPass" type="password" autocomplete="current-password" placeholder="Enter password" required>
+          </div>
+          <div class="form-msg" id="loginMsg"></div>
+          <div class="form-actions">
+            <button class="btn btn-light" type="button" data-close="loginModal">Cancel</button>
+            <button class="btn btn-dark" type="submit">Login</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Admin Modal -->
+  <div class="modal" id="adminModal" aria-hidden="true">
+    <div class="modal-panel wide" role="dialog" aria-modal="true" aria-labelledby="adminTitle">
+      <div class="modal-head">
+        <div>
+          <h2 id="adminTitle">Store Manager</h2>
+          <p>Add clothes, upload photos, set prices, and mark items Available or Sold Out.</p>
+        </div>
+        <button class="close-btn" type="button" data-close="adminModal" aria-label="Close">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="admin-top">
+          <div class="admin-stats">
+            <div class="stat"><b id="statTotal">0</b> Total</div>
+            <div class="stat"><b id="statAvailable">0</b> Available</div>
+            <div class="stat"><b id="statSold">0</b> Sold Out</div>
+          </div>
+          <button class="btn btn-light" type="button" id="logoutBtn">Logout</button>
+        </div>
+
+        <div id="configNotice"></div>
+
+        <div class="admin-layout">
+          <div class="panel-box">
+            <h3 id="formTitle">Add New Product</h3>
+            <form id="productForm" novalidate>
+              <input type="hidden" id="productId">
+              <div class="field">
+                <label for="pName">Product name</label>
+                <input class="input" id="pName" type="text" placeholder="e.g. Blue Denim Jeans" required>
+              </div>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="pCategory">Category</label>
+                  <select class="select" id="pCategory">
+                    <option>Jeans</option>
+                    <option>Shirts</option>
+                    <option>T-Shirts</option>
+                    <option>Trousers</option>
+                    <option>Jackets</option>
+                    <option>Hoodies</option>
+                    <option>Shorts</option>
+                    <option>Ethnic Wear</option>
+                    <option>Accessories</option>
+                    <option>Other</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="pPrice">Price (₹)</label>
+                  <input class="input" id="pPrice" type="number" min="0" step="1" placeholder="e.g. 999">
+                </div>
+              </div>
+              <div class="form-grid" style="margin-top:16px;">
+                <div class="field">
+                  <label for="pStatus">Status</label>
+                  <select class="select" id="pStatus">
+                    <option value="available">Available</option>
+                    <option value="sold">Sold Out</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="pPhoto">Photo</label>
+                  <input class="input" id="pPhoto" type="file" accept="image/*" style="padding:10px 12px;">
+                  <span class="hint">Upload a product photo (optional). You can leave it empty.</span>
+                </div>
+              </div>
+              <div id="photoPreviewWrap" style="display:none;margin-top:14px;">
+                <img id="photoPreview" src="" alt="Preview" style="width:100%;max-height:220px;object-fit:cover;border-radius:12px;border:1px solid var(--line);background:#ece8e2;">
+              </div>
+              <div class="form-msg" id="productMsg"></div>
+              <div class="form-actions">
+                <button class="btn btn-light" type="button" id="resetFormBtn">Clear</button>
+                <button class="btn btn-dark" type="submit" id="saveProductBtn">Save Product</button>
+              </div>
+            </form>
+          </div>
+
+          <div class="panel-box">
+            <h3>All Products</h3>
+            <div class="product-list" id="adminProductList">
+              <div class="state-box" style="padding:30px 16px;">
+                <p>No products yet. Add your first product using the form.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-app.js";
+    import { getAuth, signInAnonymously, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-auth.js";
+    import { getFirestore, collection, addDoc, updateDoc, deleteDoc, doc, onSnapshot, query, orderBy, serverTimestamp } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore.js";
+    import { getStorage, ref, uploadBytes, getDownloadURL, deleteObject } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-storage.js";
+
+    /************************************************************
+     * PRIME OUTFIT SUNAM - SETUP
+     * 1) Create a Firebase project: https://console.firebase.google.com
+     * 2) Add a Web App and paste your config below.
+     * 3) Enable Firestore Database (Start in test mode, then secure later).
+     * 4) Enable Storage (Start in test mode, then secure later).
+     * 5) Enable Authentication > Sign-in method > Anonymous (ON).
+     * 6) Replace the firebaseConfig values and publish this file.
+     *
+     * Admin login (local gate for this shop):
+     *   User ID:  jagtartari
+     *   Password: england
+     * (You can change these below.)
+     ************************************************************/
+    const ADMIN_USER = "jagtartari";
+    const ADMIN_PASS = "england";
+    const SHOP_NAME = "Prime Outfit Sunam";
+    const WHATSAPP_NUMBER = "919815878125"; // no + sign
+    const INSTAGRAM_URL = "https://www.instagram.com/prime_outfit.sunam/";
+
+    const firebaseConfig = {
+      apiKey: "PASTE_YOUR_API_KEY",
+      authDomain: "PASTE_YOUR_PROJECT_ID.firebaseapp.com",
+      projectId: "PASTE_YOUR_PROJECT_ID",
+      storageBucket: "PASTE_YOUR_PROJECT_ID.appspot.com",
+      messagingSenderId: "PASTE_YOUR_SENDER_ID",
+      appId: "PASTE_YOUR_APP_ID"
+    };
+
+    const isConfigured = firebaseConfig.apiKey && !firebaseConfig.apiKey.includes("PASTE_YOUR");
+
+    // --- State ---
+    let db = null, storage = null, auth = null;
+    let products = [];
+    let activeCategory = "all";
+    let searchTerm = "";
+    let isAdmin = localStorage.getItem("pos_admin") === "1";
+    let editingId = null;
+    let editingExistingPhotoURL = "";
+    let editingExistingPhotoPath = "";
+    let unsubProducts = null;
+
+    // --- Helpers ---
+    const $ = (id) => document.getElementById(id);
+    const esc = (s) => String(s ?? "").replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+    const fmtPrice = (p) => {
+      const n = Number(p);
+      if (!p || isNaN(n) || n <= 0) return "Price on request";
+      return "₹" + n.toLocaleString("en-IN");
+    };
+    const waLink = (productName) => {
+      const msg = productName
+        ? `Hi Prime Outfit Sunam, I want to order: ${productName}. Please confirm availability.`
+        : `Hi Prime Outfit Sunam, I want to know about your collection.`;
+      return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
+    };
+    const showMsg = (el, text, type="info") => {
+      el.className = `form-msg show ${type}`;
+      el.textContent = text;
+    };
+    const hideMsg = (el) => { el.className = "form-msg"; el.textContent = ""; };
+
+    function openModal(id){
+      const m = $(id);
+      m.classList.add("show");
+      m.setAttribute("aria-hidden","false");
+      document.body.style.overflow = "hidden";
+    }
+    function closeModal(id){
+      const m = $(id);
+      m.classList.remove("show");
+      m.setAttribute("aria-hidden","true");
+      if (![...document.querySelectorAll(".modal")].some(x => x.classList.contains("show"))) {
+        document.body.style.overflow = "";
+      }
+    }
+    document.querySelectorAll("[data-close]").forEach(btn => {
+      btn.addEventListener("click", () => closeModal(btn.dataset.close));
+    });
+    document.querySelectorAll(".modal").forEach(modal => {
+      modal.addEventListener("click", (e) => { if (e.target === modal) closeModal(modal.id); });
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") document.querySelectorAll(".modal.show").forEach(m => closeModal(m.id));
+    });
+    // --- Render products (customer view) ---
+    function getFiltered(){
+      let list = [...products];
+      if (activeCategory !== "all") list = list.filter(p => (p.category || "Other") === activeCategory);
+      if (searchTerm) {
+        const t = searchTerm.toLowerCase();
+        list = list.filter(p => (p.name || "").toLowerCase().includes(t) || (p.category || "").toLowerCase().includes(t));
+      }
+      // Available first, then newest
+      list.sort((a,b) => {
+        const as = a.status === "sold" ? 1 : 0;
+        const bs = b.status === "sold" ? 1 : 0;
+        if (as !== bs) return as - bs;
+        const at = a.createdAt?.seconds || 0;
+        const bt = b.createdAt?.seconds || 0;
+        return bt - at;
+      });
+      return list;
+    }
+
+    function renderProducts(){
+      const area = $("productsArea");
+      const list = getFiltered();
+      $("countLabel").textContent = String(list.length);
+
+      if (!isConfigured) {
+        area.innerHTML = `
+          <div class="state-box">
+            <div class="state-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 4.5l-7.4 12.8A2 2 0 0 0 4.6 20h14.8a2 2 0 0 0 1.7-2.7l-7.4-12.8a2 2 0 0 0-3.4 0z"/></svg>
+            </div>
+            <h3>Website is ready for setup</h3>
+            <p>Products will appear here after Firebase is connected. The shop owner can log in to Admin and follow the setup steps inside.</p>
+          </div>`;
+        return;
+      }
+
+      if (list.length === 0) {
+        const hasAny = products.length > 0;
+        area.innerHTML = `
+          <div class="state-box">
+            <div class="state-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+            </div>
+            <h3>${hasAny ? "No matching items" : "Collection coming soon"}</h3>
+            <p>${hasAny ? "Try a different category or search term." : "New arrivals will be added here. You can message us on WhatsApp to know what's in stock."}</p>
+            <div style="margin-top:18px;">
+              <a class="btn btn-dark" href="${waLink('')}" target="_blank" rel="noopener">Message on WhatsApp</a>
+            </div>
+          </div>`;
+        return;
+      }
+
+      area.innerHTML = `<div class="grid">${list.map(p => productCard(p)).join("")}</div>`;
+    }
+
+    function productCard(p){
+      const sold = p.status === "sold";
+      const badge = sold
+        ? `<span class="badge sold">Sold Out</span>`
+        : `<span class="badge available">Available</span>`;
+      const media = p.photoURL
+        ? `<img src="${esc(p.photoURL)}" alt="${esc(p.name || 'Product')}" loading="lazy">`
+        : `<div class="no-photo">
+             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
+             <span>Photo coming soon</span>
+           </div>`;
+      const price = fmtPrice(p.price);
+      const safeName = esc(p.name || "Product");
+      const cat = esc(p.category || "Other");
+      const orderBtn = sold
+        ? `<span class="btn-order sold-btn">Sold Out</span>`
+        : `<a class="btn-order" href="${waLink(p.name || 'this product')}" target="_blank" rel="noopener">
+             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.94 11.94 0 0 0 12.02 0C5.4 0 .02 5.38.02 12c0 2.12.55 4.18 1.6 6L0 24l6.16-1.6A11.95 11.95 0 0 0 12.02 24C18.64 24 24 18.62 24 12c0-3.2-1.25-6.2-3.48-8.52zM12.02 21.82c-1.86 0-3.68-.5-5.27-1.44l-.38-.22-3.66.95.98-3.57-.25-.37A9.8 9.8 0 0 1 2.2 12c0-5.42 4.4-9.82 9.82-9.82 2.62 0 5.08 1.02 6.93 2.88A9.74 9.74 0 0 1 21.84 12c0 5.42-4.4 9.82-9.82 9.82zm5.38-7.36c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.66.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.05-.17-.3-.02-.46.13-.6.13-.13.3-.35.44-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.6-.91-2.2-.24-.57-.48-.5-.66-.5h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.06 2.87 1.21 3.07.15.2 2.1 3.2 5.08 4.48.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.75-.72 2-1.41.24-.69.24-1.28.17-1.41-.07-.12-.27-.2-.57-.35z"/></svg>
+             Order on WhatsApp
+           </a>`;
+
+      return `
+        <article class="card">
+          <div class="card-media">
+            ${media}
+            ${badge}
+            <span class="badge-cat">${cat}</span>
+          </div>
+          <div class="card-body">
+            <div class="card-top">
+              <h3 class="card-title">${safeName}</h3>
+              <div class="card-price">${esc(price)}</div>
+            </div>
+            <div class="card-meta">${cat}</div>
+            <div class="card-actions">
+              ${orderBtn}
+            </div>
+          </div>
+        </article>`;
+    }
+    // --- Admin UI ---
+    function updateAdminUI(){
+      const pill = $("adminBtn");
+      const label = $("adminBtnLabel");
+      if (isAdmin) {
+        pill.classList.add("logged");
+        label.textContent = "Store Manager";
+      } else {
+        pill.classList.remove("logged");
+        label.textContent = "Admin Login";
+      }
+    }
+
+    function renderAdminList(){
+      const list = $("adminProductList");
+      $("statTotal").textContent = String(products.length);
+      $("statAvailable").textContent = String(products.filter(p => p.status !== "sold").length);
+      $("statSold").textContent = String(products.filter(p => p.status === "sold").length);
+
+      if (!isConfigured) {
+        list.innerHTML = `<div class="state-box" style="padding:24px 16px;"><p>Connect Firebase to start adding products.</p></div>`;
+        return;
+      }
+      if (products.length === 0) {
+        list.innerHTML = `<div class="state-box" style="padding:30px 16px;"><p>No products yet. Add your first product using the form.</p></div>`;
+        return;
+      }
+      const sorted = [...products].sort((a,b) => (b.createdAt?.seconds||0) - (a.createdAt?.seconds||0));
+      list.innerHTML = sorted.map(p => {
+        const thumb = p.photoURL
+          ? `<img class="admin-thumb" src="${esc(p.photoURL)}" alt="">`
+          : `<div class="admin-thumb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></div>`;
+        const status = p.status === "sold" ? '<span style="color:#b83d2e;font-weight:600;">Sold Out</span>' : '<span style="color:#1f7a4a;font-weight:600;">Available</span>';
+        return `
+          <div class="admin-item">
+            ${thumb}
+            <div class="admin-item-info">
+              <div class="admin-item-name">${esc(p.name || "Untitled")}</div>
+              <div class="admin-item-meta">${esc(p.category || "Other")} &bull; ${esc(fmtPrice(p.price))} &bull; ${status}</div>
+            </div>
+            <div class="admin-item-actions">
+              <button class="mini-btn" type="button" title="Mark ${p.status === 'sold' ? 'Available' : 'Sold Out'}" data-action="toggle" data-id="${esc(p.id)}">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 6 9 17l-5-5"/></svg>
+              </button>
+              <button class="mini-btn" type="button" title="Edit" data-action="edit" data-id="${esc(p.id)}">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 1 1 3 3L7 19l-4 1 1-4Z"/></svg>
+              </button>
+              <button class="mini-btn danger" type="button" title="Delete" data-action="delete" data-id="${esc(p.id)}">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h18"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
+              </button>
+            </div>
+          </div>`;
+      }).join("");
+    }
+
+    function renderConfigNotice(){
+      const box = $("configNotice");
+      if (isConfigured) {
+        box.innerHTML = `<div class="config-ok">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 6 9 17l-5-5"/></svg>
+          Connected. Products you add here will be visible to customers on the website.
+        </div>`;
+      } else {
+        box.innerHTML = `
+          <div class="setup-box">
+            <h4>One-time setup needed (free, ~5 minutes)</h4>
+            <p>To make admin updates visible to all customers, connect this website to Firebase:</p>
+            <ol>
+              <li>Go to <b>console.firebase.google.com</b> and create a project.</li>
+              <li>Add a <b>Web app</b> and copy the <code>firebaseConfig</code>.</li>
+              <li>Enable <b>Firestore Database</b>, <b>Storage</b>, and <b>Authentication &gt; Anonymous</b>.</li>
+              <li>Open this file (<code>index.html</code>) and paste your config in the <code>firebaseConfig</code> section.</li>
+              <li>Upload/publish the updated file. Done — login will work live.</li>
+            </ol>
+            <p style="margin-top:8px;"><b>Admin login:</b> User ID <code>jagtartari</code> &nbsp; Password <code>england</code></p>
+          </div>`;
+      }
+    }
+    // --- Product form ---
+    function resetProductForm(){
+      editingId = null;
+      editingExistingPhotoURL = "";
+      editingExistingPhotoPath = "";
+      $("productId").value = "";
+      $("formTitle").textContent = "Add New Product";
+      $("saveProductBtn").textContent = "Save Product";
+      $("productForm").reset();
+      $("pStatus").value = "available";
+      $("pCategory").value = "Jeans";
+      $("photoPreviewWrap").style.display = "none";
+      $("photoPreview").src = "";
+      hideMsg($("productMsg"));
+    }
+
+    function fillFormForEdit(p){
+      editingId = p.id;
+      editingExistingPhotoURL = p.photoURL || "";
+      editingExistingPhotoPath = p.photoPath || "";
+      $("productId").value = p.id;
+      $("formTitle").textContent = "Edit Product";
+      $("saveProductBtn").textContent = "Update Product";
+      $("pName").value = p.name || "";
+      $("pCategory").value = p.category || "Other";
+      $("pPrice").value = p.price ?? "";
+      $("pStatus").value = p.status || "available";
+      $("pPhoto").value = "";
+      if (p.photoURL) {
+        $("photoPreview").src = p.photoURL;
+        $("photoPreviewWrap").style.display = "block";
+      } else {
+        $("photoPreviewWrap").style.display = "none";
+        $("photoPreview").src = "";
+      }
+      hideMsg($("productMsg"));
+      $("pName").focus();
+    }
+
+    $("pPhoto").addEventListener("change", (e) => {
+      const file = e.target.files && e.target.files[0];
+      if (file) {
+        $("photoPreview").src = URL.createObjectURL(file);
+        $("photoPreviewWrap").style.display = "block";
+      }
+    });
+
+    $("resetFormBtn").addEventListener("click", resetProductForm);
+
+    async function uploadPhoto(file, productId){
+      const safeName = file.name.replace(/[^a-zA-Z0-9._-]/g, "_");
+      const path = `products/${productId}_${Date.now()}_${safeName}`;
+      const storageRef = ref(storage, path);
+      await uploadBytes(storageRef, file, { contentType: file.type || "image/jpeg" });
+      const url = await getDownloadURL(storageRef);
+      return { url, path };
+    }
+
+    async function saveProduct(e){
+      e.preventDefault();
+      const msg = $("productMsg");
+      hideMsg(msg);
+
+      if (!isConfigured) {
+        showMsg(msg, "Firebase is not connected yet. Please add your Firebase config in index.html (see setup steps above).", "error");
+        return;
+      }
+      if (!auth || !auth.currentUser) {
+        showMsg(msg, "Connecting... please try again in a moment.", "error");
+        return;
+      }
+
+      const name = $("pName").value.trim();
+      const category = $("pCategory").value;
+      const priceRaw = $("pPrice").value;
+      const price = priceRaw === "" ? "" : Number(priceRaw);
+      const status = $("pStatus").value;
+      const file = $("pPhoto").files && $("pPhoto").files[0];
+
+      if (!name) { showMsg(msg, "Please enter a product name.", "error"); return; }
+
+      const btn = $("saveProductBtn");
+      btn.disabled = true;
+      btn.textContent = "Saving...";
+
+      try {
+        if (editingId) {
+          // Update
+          const refDoc = doc(db, "products", editingId);
+          let photoURL = editingExistingPhotoURL;
+          let photoPath = editingExistingPhotoPath;
+
+          if (file) {
+            const uploaded = await uploadPhoto(file, editingId);
+            // delete old photo if exists
+            if (editingExistingPhotoPath) {
+              try { await deleteObject(ref(storage, editingExistingPhotoPath)); } catch(_) {}
+            }
+            photoURL = uploaded.url;
+            photoPath = uploaded.path;
+          }
+
+          await updateDoc(refDoc, {
+            name, category, price, status, photoURL, photoPath,
+            updatedAt: serverTimestamp()
+          });
+          showMsg(msg, "Product updated successfully.", "success");
+          resetProductForm();
+        } else {
+          // Create
+          const docRef = await addDoc(collection(db, "products"), {
+            name, category, price, status,
+            photoURL: "",
+            photoPath: "",
+            createdAt: serverTimestamp(),
+            updatedAt: serverTimestamp()
+          });
+
+          if (file) {
+            const uploaded = await uploadPhoto(file, docRef.id);
+            await updateDoc(docRef, { photoURL: uploaded.url, photoPath: uploaded.path, updatedAt: serverTimestamp() });
+          }
+
+          showMsg(msg, "Product added successfully.", "success");
+          resetProductForm();
+        }
+      } catch (err) {
+        console.error(err);
+        showMsg(msg, "Could not save product. Check your Firebase setup/rules. (" + (err?.code || err?.message || "error") + ")", "error");
+      } finally {
+        btn.disabled = false;
+        btn.textContent = editingId ? "Update Product" : "Save Product";
+      }
+    }
+
+    $("productForm").addEventListener("submit", saveProduct);
+    // --- Admin list actions ---
+    $("adminProductList").addEventListener("click", async (e) => {
+      const btn = e.target.closest("[data-action]");
+      if (!btn) return;
+      const id = btn.dataset.id;
+      const action = btn.dataset.action;
+      const p = products.find(x => x.id === id);
+      if (!p) return;
+
+      if (action === "edit") {
+        fillFormForEdit(p);
+        return;
+      }
+
+      if (action === "toggle") {
+        if (!isConfigured || !auth?.currentUser) return;
+        btn.disabled = true;
+        try {
+          await updateDoc(doc(db, "products", id), {
+            status: p.status === "sold" ? "available" : "sold",
+            updatedAt: serverTimestamp()
+          });
+        } catch (err) {
+          alert("Could not update status. Check Firebase setup.");
+          console.error(err);
+        } finally {
+          btn.disabled = false;
+        }
+        return;
+      }
+
+      if (action === "delete") {
+        const ok = confirm(`Delete "${p.name || "this product"}"? This cannot be undone.`);
+        if (!ok) return;
+        btn.disabled = true;
+        try {
+          await deleteDoc(doc(db, "products", id));
+          if (p.photoPath) {
+            try { await deleteObject(ref(storage, p.photoPath)); } catch(_) {}
+          }
+          if (editingId === id) resetProductForm();
+        } catch (err) {
+          alert("Could not delete product. Check Firebase setup.");
+          console.error(err);
+        } finally {
+          btn.disabled = false;
+        }
+      }
+    });
+
+    // --- Login / logout ---
+    function handleAdminButton(){
+      if (isAdmin) {
+        renderConfigNotice();
+        renderAdminList();
+        openModal("adminModal");
+      } else {
+        hideMsg($("loginMsg"));
+        $("loginForm").reset();
+        openModal("loginModal");
+      }
+    }
+
+    $("adminBtn").addEventListener("click", handleAdminButton);
+    $("adminFooterLink").addEventListener("click", (e) => { e.preventDefault(); handleAdminButton(); });
+
+    $("loginForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const u = $("loginUser").value.trim();
+      const p = $("loginPass").value;
+      if (u === ADMIN_USER && p === ADMIN_PASS) {
+        isAdmin = true;
+        localStorage.setItem("pos_admin", "1");
+        updateAdminUI();
+        closeModal("loginModal");
+        renderConfigNotice();
+        renderAdminList();
+        openModal("adminModal");
+      } else {
+        showMsg($("loginMsg"), "Wrong user ID or password.", "error");
+      }
+    });
+
+    $("logoutBtn").addEventListener("click", () => {
+      isAdmin = false;
+      localStorage.removeItem("pos_admin");
+      updateAdminUI();
+      closeModal("adminModal");
+      resetProductForm();
+    });
+
+    // --- Filters / search ---
+    $("filters").addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-filter]");
+      if (!btn) return;
+      activeCategory = btn.dataset.filter;
+      document.querySelectorAll(".filter-chip").forEach(b => b.classList.toggle("active", b === btn));
+      renderProducts();
+    });
+    $("searchInput").addEventListener("input", (e) => {
+      searchTerm = e.target.value.trim();
+      renderProducts();
+    });
+    // --- Firebase init & live sync ---
+    async function init(){
+      updateAdminUI();
+      renderConfigNotice();
+
+      if (!isConfigured) {
+        $("stockLabel").textContent = "Setup needed";
+        renderProducts();
+        return;
+      }
+
+      try {
+        const app = initializeApp(firebaseConfig);
+        auth = getAuth(app);
+        db = getFirestore(app);
+        storage = getStorage(app);
+
+        onAuthStateChanged(auth, (user) => {
+          if (user) {
+            $("stockLabel").textContent = "Live updates on";
+            subscribeProducts();
+          }
+        });
+
+        await signInAnonymously(auth);
+      } catch (err) {
+        console.error(err);
+        $("stockLabel").textContent = "Connection error";
+        $("productsArea").innerHTML = `
+          <div class="state-box">
+            <div class="state-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 4.5l-7.4 12.8A2 2 0 0 0 4.6 20h14.8a2 2 0 0 0 1.7-2.7l-7.4-12.8a2 2 0 0 0-3.4 0z"/></svg>
+            </div>
+            <h3>Could not connect</h3>
+            <p>Please check the Firebase config in <code>index.html</code> and make sure Anonymous sign-in is enabled.</p>
+          </div>`;
+      }
+    }
+
+    function subscribeProducts(){
+      if (unsubProducts) unsubProducts();
+      const q = query(collection(db, "products"), orderBy("createdAt", "desc"));
+      unsubProducts = onSnapshot(q, (snap) => {
+        products = snap.docs.map(d => ({ id: d.id, ...d.data() }));
+        renderProducts();
+        if (isAdmin) renderAdminList();
+      }, (err) => {
+        console.error(err);
+        // Fallback without orderBy (in case index/rules issue)
+        const q2 = collection(db, "products");
+        unsubProducts = onSnapshot(q2, (snap) => {
+          products = snap.docs.map(d => ({ id: d.id, ...d.data() }));
+          renderProducts();
+          if (isAdmin) renderAdminList();
+        }, (err2) => {
+          console.error(err2);
+          $("stockLabel").textContent = "Connection error";
+          $("productsArea").innerHTML = `
+            <div class="state-box">
+              <div class="state-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 4.5l-7.4 12.8A2 2 0 0 0 4.6 20h14.8a2 2 0 0 0 1.7-2.7l-7.4-12.8a2 2 0 0 0-3.4 0z"/></svg>
+              </div>
+              <h3>Cannot load products</h3>
+              <p>Check Firestore rules and make sure Firestore/Storage are enabled in Firebase.</p>
+            </div>`;
+        });
+      });
+    }
+
+    init();
+  </script>
+</body>
+</html>
