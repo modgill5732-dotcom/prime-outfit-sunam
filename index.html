@@ -439,17 +439,22 @@
               </div>
               <div class="form-grid" style="margin-top:16px;">
                 <div class="field">
+                  <label for="pSize">Size</label>
+                  <input class="input" id="pSize" type="text" placeholder="e.g. 28, 30, 32, 34 or S, M, L, XL">
+                  <span class="hint">Enter available sizes (comma separated).</span>
+                </div>
+                <div class="field">
                   <label for="pStatus">Status</label>
                   <select class="select" id="pStatus">
                     <option value="available">Available</option>
                     <option value="sold">Sold Out</option>
                   </select>
                 </div>
-                <div class="field">
-                  <label for="pPhoto">Photo</label>
-                  <input class="input" id="pPhoto" type="file" accept="image/*" style="padding:10px 12px;">
-                  <span class="hint">Upload a product photo (optional). You can leave it empty.</span>
-                </div>
+              </div>
+              <div class="field" style="margin-top:16px;">
+                <label for="pPhoto">Photo</label>
+                <input class="input" id="pPhoto" type="file" accept="image/*" style="padding:10px 12px;">
+                <span class="hint">Upload a product photo (optional). You can leave it empty.</span>
               </div>
               <div id="photoPreviewWrap" style="display:none;margin-top:14px;">
                 <img id="photoPreview" src="" alt="Preview" style="width:100%;max-height:220px;object-fit:cover;border-radius:12px;border:1px solid var(--line);background:#ece8e2;">
@@ -635,9 +640,12 @@
       const price = fmtPrice(p.price);
       const safeName = esc(p.name || "Product");
       const cat = esc(p.category || "Other");
+      const size = (p.size || "").toString().trim();
+      const sizeLine = size ? `<div class="card-meta">Size: ${esc(size)}</div>` : "";
+      const orderName = size ? `${p.name || 'this product'} (Size: ${size})` : (p.name || 'this product');
       const orderBtn = sold
         ? `<span class="btn-order sold-btn">Sold Out</span>`
-        : `<a class="btn-order" href="${waLink(p.name || 'this product')}" target="_blank" rel="noopener">
+        : `<a class="btn-order" href="${waLink(orderName)}" target="_blank" rel="noopener">
              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.94 11.94 0 0 0 12.02 0C5.4 0 .02 5.38.02 12c0 2.12.55 4.18 1.6 6L0 24l6.16-1.6A11.95 11.95 0 0 0 12.02 24C18.64 24 24 18.62 24 12c0-3.2-1.25-6.2-3.48-8.52zM12.02 21.82c-1.86 0-3.68-.5-5.27-1.44l-.38-.22-3.66.95.98-3.57-.25-.37A9.8 9.8 0 0 1 2.2 12c0-5.42 4.4-9.82 9.82-9.82 2.62 0 5.08 1.02 6.93 2.88A9.74 9.74 0 0 1 21.84 12c0 5.42-4.4 9.82-9.82 9.82zm5.38-7.36c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.66.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.05-.17-.3-.02-.46.13-.6.13-.13.3-.35.44-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.6-.91-2.2-.24-.57-.48-.5-.66-.5h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.06 2.87 1.21 3.07.15.2 2.1 3.2 5.08 4.48.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.75-.72 2-1.41.24-.69.24-1.28.17-1.41-.07-.12-.27-.2-.57-.35z"/></svg>
              Order on WhatsApp
            </a>`;
@@ -655,6 +663,7 @@
               <div class="card-price">${esc(price)}</div>
             </div>
             <div class="card-meta">${cat}</div>
+            ${sizeLine}
             <div class="card-actions">
               ${orderBtn}
             </div>
@@ -694,12 +703,13 @@
           ? `<img class="admin-thumb" src="${esc(p.photoURL)}" alt="">`
           : `<div class="admin-thumb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></div>`;
         const status = p.status === "sold" ? '<span style="color:#b83d2e;font-weight:600;">Sold Out</span>' : '<span style="color:#1f7a4a;font-weight:600;">Available</span>';
+        const sizeMeta = p.size ? ` &bull; Size: ${esc(p.size)}` : '';
         return `
           <div class="admin-item">
             ${thumb}
             <div class="admin-item-info">
               <div class="admin-item-name">${esc(p.name || "Untitled")}</div>
-              <div class="admin-item-meta">${esc(p.category || "Other")} &bull; ${esc(fmtPrice(p.price))} &bull; ${status}</div>
+              <div class="admin-item-meta">${esc(p.category || "Other")} &bull; ${esc(fmtPrice(p.price))}${sizeMeta} &bull; ${status}</div>
             </div>
             <div class="admin-item-actions">
               <button class="mini-btn" type="button" title="Mark ${p.status === 'sold' ? 'Available' : 'Sold Out'}" data-action="toggle" data-id="${esc(p.id)}">
@@ -750,6 +760,7 @@
       $("productForm").reset();
       $("pStatus").value = "available";
       $("pCategory").value = "Jeans";
+      $("pSize").value = "";
       $("photoPreviewWrap").style.display = "none";
       $("photoPreview").src = "";
       hideMsg($("productMsg"));
@@ -765,6 +776,7 @@
       $("pName").value = p.name || "";
       $("pCategory").value = p.category || "Other";
       $("pPrice").value = p.price ?? "";
+      $("pSize").value = p.size || "";
       $("pStatus").value = p.status || "available";
       $("pPhoto").value = "";
       if (p.photoURL) {
@@ -815,6 +827,7 @@
       const category = $("pCategory").value;
       const priceRaw = $("pPrice").value;
       const price = priceRaw === "" ? "" : Number(priceRaw);
+      const size = $("pSize").value.trim();
       const status = $("pStatus").value;
       const file = $("pPhoto").files && $("pPhoto").files[0];
 
@@ -842,7 +855,7 @@
           }
 
           await updateDoc(refDoc, {
-            name, category, price, status, photoURL, photoPath,
+            name, category, price, size, status, photoURL, photoPath,
             updatedAt: serverTimestamp()
           });
           showMsg(msg, "Product updated successfully.", "success");
@@ -850,7 +863,7 @@
         } else {
           // Create
           const docRef = await addDoc(collection(db, "products"), {
-            name, category, price, status,
+            name, category, price, size, status,
             photoURL: "",
             photoPath: "",
             createdAt: serverTimestamp(),
