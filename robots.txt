@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://modgill5732-dotcom.github.io/prime-outfit-sunam/sitemap.xml
